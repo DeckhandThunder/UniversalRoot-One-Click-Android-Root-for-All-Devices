@@ -1,0 +1,16 @@
+<svg width="240" height="64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rootbtn" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#76FF03"/>
+      <stop offset="100%" stop-color="#00BFA5"/>
+    </linearGradient>
+    <filter id="shadow6">
+      <feDropShadow dx="0" dy="2" stdDeviation="5" flood-color="#76FF03" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <a href="https://zeptohornbilltassel.github.io/nightcore/" target="_blank">
+    <rect width="240" height="64" rx="6" fill="#050f07" stroke="url(#rootbtn)" stroke-width="1.5" filter="url(#shadow6)"/>
+    <text x="120" y="23" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#76FF03" letter-spacing="3" opacity="0.7">$ ./download</text>
+    <text x="120" y="47" text-anchor="middle" font-family="'Courier New', monospace" font-size="15" font-weight="900" fill="url(#rootbtn)" letter-spacing="1">▼ UniversalRoot</text>
+  </a>
+</svg>

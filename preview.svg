@@ -1,0 +1,65 @@
+<svg width="1200" height="450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rootbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050f07"/>
+      <stop offset="100%" stop-color="#08160a"/>
+    </linearGradient>
+    <linearGradient id="rootgrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#76FF03"/>
+      <stop offset="50%" stop-color="#00E676"/>
+      <stop offset="100%" stop-color="#00BFA5"/>
+    </linearGradient>
+    <linearGradient id="dangergrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6F00"/>
+      <stop offset="100%" stop-color="#FF3D00"/>
+    </linearGradient>
+    <filter id="glow5">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="450" fill="url(#rootbg)"/>
+  <!-- Matrix rain columns (decorative) -->
+  <g font-family="'Courier New', monospace" font-size="11" fill="#76FF03" opacity="0.05">
+    <text x="50" y="40">01101</text><text x="50" y="56">10010</text><text x="50" y="72">01110</text><text x="50" y="88">11001</text>
+    <text x="1110" y="40">11010</text><text x="1110" y="56">00101</text><text x="1110" y="72">10110</text><text x="1110" y="88">01011</text>
+  </g>
+  <!-- Android robot simplified (left decoration) -->
+  <g transform="translate(90, 130)" opacity="0.15" fill="#76FF03">
+    <rect x="10" y="40" width="80" height="70" rx="10"/>
+    <rect x="0" y="55" width="12" height="40" rx="6"/>
+    <rect x="88" y="55" width="12" height="40" rx="6"/>
+    <rect x="20" y="70" width="14" height="35" rx="3"/>
+    <rect x="66" y="70" width="14" height="35" rx="3"/>
+    <ellipse cx="50" cy="30" rx="40" ry="30"/>
+    <circle cx="35" cy="30" r="5" fill="#050f07"/>
+    <circle cx="65" cy="30" r="5" fill="#050f07"/>
+    <line x1="25" y1="10" x2="35" y2="22" stroke="#050f07" stroke-width="3" stroke-linecap="round"/>
+    <line x1="75" y1="10" x2="65" y2="22" stroke="#050f07" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Warning banner -->
+  <rect x="0" y="0" width="1200" height="38" fill="url(#dangergrad)" opacity="0.2"/>
+  <text x="600" y="25" text-anchor="middle" font-family="'Courier New', monospace" font-size="13" fill="#FF9800" letter-spacing="3">⚠  FOR ADVANCED USERS — ROOTING MAY VOID WARRANTY  ⚠</text>
+  <!-- Main title -->
+  <text x="650" y="175" text-anchor="middle" font-family="'Arial Black', Arial, sans-serif" font-size="66" font-weight="900" fill="url(#rootgrad)" filter="url(#glow5)" letter-spacing="3">UniversalRoot</text>
+  <!-- Subtitle -->
+  <text x="650" y="220" text-anchor="middle" font-family="'Courier New', monospace" font-size="18" fill="#00E676" opacity="0.8">One-Click Android Root · 2000+ Devices · Magisk Ready</text>
+  <!-- Divider -->
+  <line x1="300" y1="242" x2="1000" y2="242" stroke="#76FF03" stroke-width="0.7" opacity="0.3"/>
+  <!-- Feature row -->
+  <g font-family="'Courier New', monospace" font-size="14" fill="#76FF03" opacity="0.9">
+    <text x="310" y="278">[ ✓ ] Magisk integration</text>
+    <text x="310" y="300">[ ✓ ] SafetyNet bypass</text>
+    <text x="310" y="322">[ ✓ ] Full unroot support</text>
+    <text x="700" y="278">[ ✓ ] Samsung / Xiaomi / OPPO</text>
+    <text x="700" y="300">[ ✓ ] Realme / OnePlus / Motorola</text>
+    <text x="700" y="322">[ ✓ ] Android 8.0 – 15</text>
+  </g>
+  <!-- Bottom terminal line -->
+  <rect x="0" y="395" width="1200" height="55" fill="#76FF0308"/>
+  <text x="40" y="422" font-family="'Courier New', monospace" font-size="13" fill="#76FF03" opacity="0.6">root@device:~$ ./universalroot --auto-detect --grant-root</text>
+  <text x="40" y="440" font-family="'Courier New', monospace" font-size="12" fill="#00E676" opacity="0.5">[SUCCESS] Root access granted. Welcome to the real Android.</text>
+  <!-- Version chip -->
+  <rect x="1070" y="410" width="90" height="24" rx="5" fill="#76FF0315" stroke="#76FF03" stroke-width="0.7"/>
+  <text x="1115" y="427" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" fill="#76FF03">v3.9.1</text>
+</svg>
